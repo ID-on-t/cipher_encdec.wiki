@@ -31,18 +31,18 @@ This is how an instance should be created. A String is given as parameter and bu
 
 ### Caesar_Cipher
 If you want to encode your String you need to give one Number as Parameter. The Parameter decides how much we raise in our List.
-`cp.enc_caesar_cipher(3)`
-`cp.dec_caesar_cipher(3)`
+> `cp.enc_caesar_cipher(3)`
+> `cp.dec_caesar_cipher(3)`
 
 ## Example
 Look at the Actual List of Letter if you want to see the shift
-`cp = Cipher("Hello World!")
-cp.out_sentence()
-cp.enc_caesar_cipher(3)
-cp.out_sentence()
+> cp = Cipher("Hello World!")
+> cp.out_sentence()
+> cp.enc_caesar_cipher(3)
+> cp.out_sentence()
 
-Hello World!
-Khoor#Zruog$`
+> Hello World!
+> Khoor#Zruog$
 
 
 
