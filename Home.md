@@ -4,7 +4,7 @@ Welcome to the Cipher.py wiki!
 Im creating this for fun and giving my best to give you enough space to work out your own series of Keys to encode and decode your Data. I also created a lot of Error Messages to lead you to the right direction. Also i want to make it as easy as posslible for you to create own Keys.
 I´ll update more Content as soon as i can. Have fun  
 
-### Create Instances
+# Create Instances
 
 This is how an instance should be created. A String is given as parameter and builds the Object that gets encoded or decoded.
 
@@ -19,7 +19,7 @@ This is how an instance should be created. A String is given as parameter and bu
 
                          cp.sentence = "Hello Chickenwing"
 
-### Actual List of Letter
+# Actual List of Letter
 
                          1: ' ', 2: '!', 3: '"', 4: '#', 5: '$', 6: '%', 7: '&', 8: "'", 9: '(', 10: ')', 11: '*',
                          12: '+', 13: ',', 14: '-', 15: '.', 16: '/', 17: '0', 18: '1', 19: '2', 20: '3', 21: '4',
@@ -32,7 +32,7 @@ This is how an instance should be created. A String is given as parameter and bu
                          82: 'q', 83: 'r', 84: 's', 85: 't', 86: 'u', 87: 'v', 88: 'w', 89: 'x', 90: 'y', 91: 'z',
                          92: '{', 93: '|', 94: '}', 95: '~'
 
-### Caesar_Cipher
+# Caesar_Cipher
 If you want to encode your String you need to give one Number as Parameter. 
 The Parameter decides how much we raise the Number in our List.
 
