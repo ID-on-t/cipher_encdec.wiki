@@ -36,6 +36,7 @@ If you want to encode your String you need to give one Number as Parameter. The 
 
 ## Example
 Look at the Actual List of Letter if you want to see the shift
+
                          cp = Cipher("Hello World!")
                          cp.out_sentence()
                          cp.enc_caesar_cipher(3)
