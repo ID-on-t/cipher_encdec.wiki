@@ -7,13 +7,16 @@ I´ll update more Content as soon as i can. Have fun
 ### Create Instances
 
 This is how an instance should be created. A String is given as parameter and builds the Object that gets encoded or decoded.
+
                          cp = Cipher("Hello World")
 
 ## Printing the String
+
                          print(cp.sentence)
                          cp.out_sentence()
 
 ## Changing String
+
                          cp.sentence = "Hello Chickenwing"
 
 ### Actual List of Letter
@@ -30,8 +33,12 @@ This is how an instance should be created. A String is given as parameter and bu
                          92: '{', 93: '|', 94: '}', 95: '~'
 
 ### Caesar_Cipher
-If you want to encode your String you need to give one Number as Parameter. The Parameter decides how much we raise in our List.
+If you want to encode your String you need to give one Number as Parameter. 
+The Parameter decides how much we raise the Number in our List.
+
                          cp.enc_caesar_cipher(3)
+If you want to decode it back to its first state you need to give the same Parameter as in the enc function.
+
                          cp.dec_caesar_cipher(3)
 
 ## Example
