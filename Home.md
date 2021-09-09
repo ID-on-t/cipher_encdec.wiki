@@ -49,12 +49,26 @@ Look at the Actual List of Letter if you want to see the shift
                          cp.out_sentence()
                          cp.enc_caesar_cipher(3)
                          cp.out_sentence()
+                         cp.dec_caesar_cipher(3)
+                         cp.out_sentence()
 
 # Letter to Number
 This function swaps the letters in a sentence for its counternumber
-Look at the Actual List of Letter if you want to see the swap.
+Look at the Actual List of Letter if you want to see the swap. This function unses the List for swapping.
 
-   cp.enc_letter_to_number()
+
+
+## Example
+                         cp = Cipher("Hello")
+                         cp.out_sentence()
+                         cp.enc_letter_to_number()
+                         cp.out_sentence()
+                         cp.dec_letter_to_number
+                         cp.out_sentence()
+
+# Create Letter Number List
+
+## Coming soon
 
 
 
