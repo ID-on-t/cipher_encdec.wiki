@@ -50,8 +50,11 @@ Look at the Actual List of Letter if you want to see the shift
                          cp.enc_caesar_cipher(3)
                          cp.out_sentence()
 
-                         Hello World!
-                         Khoor#Zruog$
+# Letter to Number
+This function swaps the letters in a sentence for its counternumber
+Look at the Actual List of Letter if you want to see the swap.
+
+   cp.enc_letter_to_number()
 
 
 
