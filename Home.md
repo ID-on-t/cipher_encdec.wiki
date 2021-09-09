@@ -54,7 +54,7 @@ Look at the Actual List of Letter if you want to see the shift
 
 # Letter to Number
 This function swaps the letters in a sentence for its counternumber
-Look at the Actual List of Letter if you want to see the swap. This function unses the List for swapping.
+Look at the Actual List of Letter if you want to see the swap.
 
 
 
