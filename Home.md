@@ -8,7 +8,7 @@ I´ll update more Content as soon as i can. Have fun
 
 This is how an instance should be created. A String is given as parameter and builds the Object that gets encoded or decoded.
                          
-                         import Cipher
+                         from Cipher import Cipher
                          cp = Cipher("Hello World")
 
 ## Printing the String
