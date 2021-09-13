@@ -5,6 +5,7 @@ Im creating this for fun and giving my best to give you enough space to work out
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Object Creating
 ## This is how you create an Object
+Create an Object like so. The Variablename depends on what you want but i personaly prefere cp and i will use it in this Wiki to show what this Module does.
 
                 cp = Cipher("Hello World!")
 
@@ -22,7 +23,7 @@ Prints out the current Sentence that gets Encoded or Decoded.
                 cp.out_sentence()
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Prints out the current Letter-Number List.
+Prints out the current Letter-Number List. This shows you exactly which Number belongs to which Letter.
 
                 cp.out_letter_number_list()
 
@@ -59,11 +60,11 @@ There need to be no specific order for your Letters.
 # ENC / DEC
 ## This are Methods to ENC and DEC
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-This Method switches the Letter for the Number that is signed to it in the Letter-Number List
+This Method switches the Letter for the Number that is signed to it in the Letter-Number List.
 
                 cp.enc_letter_to_number()
 
-This Method switches the Numbers back to its Letters. Make sure to use the same Letter-Number List. Otherwise it will not work
+This Method switches the Numbers back to its Letters. Make sure to use the same Letter-Number List. Otherwise it will not work.
 
                 cp.dec_letter_to_number()
 
@@ -72,10 +73,10 @@ This Method goes up the given Number in the Letter-Number List. If a = 1 and b =
 
                 cp.enc_caesar_cipher(3)
 
-This Method returns the Enc version but make sure to take the same Number and the same Letter-Number List
+This Method returns the Enc version but make sure to take the same Number and the same Letter-Number List.
 
                 cp.dec_caesar_cipher(3)
 
-You can also use this Methods backwards to first substract that number with DEC and than reverse it back with ENC
+You can also use this Methods backwards to first substract that number with DEC and than reverse it back with ENC.
 
 
