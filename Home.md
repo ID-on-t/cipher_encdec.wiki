@@ -1,5 +1,5 @@
 # Intro
-## Im creating this for fun and giving my best to give you enough space to work out your own series of Keys to encode and decode your Data. I also created a lot of Error Messages to lead you to the right direction. Also i want to make it as easy as posslible for you to create own Keys. I´ll update more Content as soon as i can. Have fun  
+Im creating this for fun and giving my best to give you enough space to work out your own series of Keys to encode and decode your Data. I also created a lot of Error Messages to lead you to the right direction. Also i want to make it as easy as posslible for you to create own Keys. I´ll update more Content as soon as i can. Have fun  
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -65,7 +65,7 @@ This Method switches the Letter for the Number that is signed to it in the Lette
 
 This Method switches the Numbers back to its Letters. Make sure to use the same Letter-Number List. Otherwise it will not work
 
-                cp.enc_letter_to_number()
+                cp.dec_letter_to_number()
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 This Method goes up the given Number in the Letter-Number List. If a = 1 and b = 2 and you want to Encode the sentence "a" with the number 1, your sentence is now "b". 
@@ -74,6 +74,8 @@ This Method goes up the given Number in the Letter-Number List. If a = 1 and b =
 
 This Method returns the Enc version but make sure to take the same Number and the same Letter-Number List
 
-                cp.enc_caesar_cipher(3)
+                cp.dec_caesar_cipher(3)
+
+You can also use this Methods backwards to first substract that number with DEC and than reverse it back with ENC
 
 
