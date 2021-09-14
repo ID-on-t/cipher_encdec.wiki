@@ -1,5 +1,17 @@
 # Intro
 Im creating this for fun and giving my best to give you enough space to work out your own series of Keys to encode and decode your Data. I also created a lot of Error Messages to lead you to the right direction. Also i want to make it as easy as posslible for you to create own Keys. I´ll update more Content as soon as i can. Have fun  
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Downloading
+## This is how you install cipher_encdec and import it to your Code
+### First open your CMD and type 
+
+                pip install cipher_encdec
+
+### To import it to your Code you need to type
+
+                from cipher_secure import Cipher
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
