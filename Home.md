@@ -60,6 +60,7 @@ There need to be no specific order for your Letters.
 # ENC / DEC
 ## This are Methods to ENC and DEC
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+### Letter Number Switch
 This Method switches the Letter for the Number that is signed to it in the Letter-Number List.
 
                 cp.enc_letter_to_number()
@@ -67,8 +68,9 @@ This Method switches the Letter for the Number that is signed to it in the Lette
 This Method switches the Numbers back to its Letters. Make sure to use the same Letter-Number List. Otherwise it will not work.
 
                 cp.dec_letter_to_number()
-
----------------------------------------------------------------------------------------------------------------------------------------------------------
+#
+#
+### Ceasar Cipher
 This Method goes up the given Number in the Letter-Number List. If a = 1 and b = 2 and you want to Encode the sentence "a" with the number 1, your sentence is now "b". 
 
                 cp.enc_caesar_cipher(3)
@@ -78,5 +80,28 @@ This Method returns the Enc version but make sure to take the same Number and th
                 cp.dec_caesar_cipher(3)
 
 You can also use this Methods backwards to first substract that number with DEC and than reverse it back with ENC.
+#
+#
+### Column Cipher
+This Methode builds Columns in wich the Letters are reordered
+The Sentence "Hello!" with the Columnnumber 3 given as Parameter will be put into the Collomuns.
+
+                |H|e|l|
+                |l|o|!|
+
+Now every Column will be saved and added together 
+
+                Column 1 = Hl
+                Column 2 = eo
+                Column 3 = l!
+
+Your new Sentence look now like that "Hleol!"
+
+                cp.enc_columns(3)
+
+To decode the Sentence put the same Number as Parameter
+
+                cp.enc_columns(3)
+
 
 
