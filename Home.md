@@ -10,7 +10,7 @@ Im creating this for fun and giving my best to give you enough space to work out
 
 ### To import it to your Code you need to type
 
-                from cipher_secure import Cipher
+                from cipher_encdec import Cipher
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
